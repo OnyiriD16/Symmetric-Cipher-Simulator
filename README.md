@@ -16,4 +16,12 @@ The simplified cipher is for learning and demonstration only. It is not suitable
 
 ## Source
 
-`Symmetric Cipher Simulator.cpp`
+`main.cpp`
+
+## Build
+
+The source uses C++14 features. Compile with a C++14-or-newer compiler, for example:
+
+```bash
+g++ -std=c++14 main.cpp -o cipher-simulator
+```
